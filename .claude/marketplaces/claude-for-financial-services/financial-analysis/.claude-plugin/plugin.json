@@ -1,0 +1,9 @@
+{
+  "name": "financial-analysis",
+  "version": "1.0.0",
+  "description": "Core financial analysis skills and data connectors",
+  "author": { "name": "Anthropic" },
+  "skills": [],
+  "hooks": {},
+  "mcpServers": {}
+}

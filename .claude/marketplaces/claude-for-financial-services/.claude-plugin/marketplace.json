@@ -1,1 +1,51 @@
-{"name":"claude-for-financial-services","description":"Financial services plugins for Claude Code","owner":{"name":"Anthropic"},"plugins":[{"name":"earnings-reviewer","source":"./earnings-reviewer","version":"1.0.0","description":"Earnings report reviewer for financial services"}]}
+{
+  "name": "claude-for-financial-services",
+  "description": "Financial services plugins for Claude Code — covering investment banking, equity research, financial analysis, trading operations, and advisory workflows.",
+  "owner": {
+    "name": "Anthropic"
+  },
+  "plugins": [
+    {
+      "name": "financial-analysis",
+      "source": "./financial-analysis",
+      "version": "1.0.0",
+      "description": "Core financial analysis skills and data connectors"
+    },
+    {
+      "name": "pitch-agent",
+      "source": "./pitch-agent",
+      "version": "1.0.0",
+      "description": "Investment pitch creation and deal presentation agent"
+    },
+    {
+      "name": "gl-reconciler",
+      "source": "./gl-reconciler",
+      "version": "1.0.0",
+      "description": "General ledger reconciliation and close automation"
+    },
+    {
+      "name": "market-researcher",
+      "source": "./market-researcher",
+      "version": "1.0.0",
+      "description": "Market research, competitive intelligence, and sector analysis"
+    },
+    {
+      "name": "investment-banking",
+      "source": "./investment-banking",
+      "version": "1.0.0",
+      "description": "Investment banking workflow skills — M&A, DCF, comparables"
+    },
+    {
+      "name": "equity-research",
+      "source": "./equity-research",
+      "version": "1.0.0",
+      "description": "Equity research and fundamental analysis skills"
+    },
+    {
+      "name": "earnings-reviewer",
+      "source": "./earnings-reviewer",
+      "version": "1.0.0",
+      "description": "Earnings report review and financial statement analysis"
+    }
+  ]
+}

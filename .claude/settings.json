@@ -1,4 +1,13 @@
 {
+  "enabledPlugins": {
+    "earnings-reviewer@claude-for-financial-services": true,
+    "financial-analysis@claude-for-financial-services": true,
+    "pitch-agent@claude-for-financial-services": true,
+    "gl-reconciler@claude-for-financial-services": true,
+    "market-researcher@claude-for-financial-services": true,
+    "investment-banking@claude-for-financial-services": true,
+    "equity-research@claude-for-financial-services": true
+  },
   "extraKnownMarketplaces": {
     "claude-for-financial-services": {
       "source": {
@@ -6,8 +15,5 @@
         "path": ".claude/marketplaces/claude-for-financial-services"
       }
     }
-  },
-  "enabledPlugins": {
-    "earnings-reviewer@claude-for-financial-services": true
   }
 }

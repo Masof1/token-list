@@ -1,0 +1,9 @@
+{
+  "name": "equity-research",
+  "version": "1.0.0",
+  "description": "Equity research and fundamental analysis skills",
+  "author": { "name": "Anthropic" },
+  "skills": [],
+  "hooks": {},
+  "mcpServers": {}
+}

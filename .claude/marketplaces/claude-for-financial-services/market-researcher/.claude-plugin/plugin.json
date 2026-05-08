@@ -1,0 +1,9 @@
+{
+  "name": "market-researcher",
+  "version": "1.0.0",
+  "description": "Market research, competitive intelligence, and sector analysis",
+  "author": { "name": "Anthropic" },
+  "skills": [],
+  "hooks": {},
+  "mcpServers": {}
+}

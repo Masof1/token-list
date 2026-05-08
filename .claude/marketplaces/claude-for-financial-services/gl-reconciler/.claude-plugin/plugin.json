@@ -1,0 +1,9 @@
+{
+  "name": "gl-reconciler",
+  "version": "1.0.0",
+  "description": "General ledger reconciliation and close automation",
+  "author": { "name": "Anthropic" },
+  "skills": [],
+  "hooks": {},
+  "mcpServers": {}
+}

@@ -1,0 +1,9 @@
+{
+  "name": "pitch-agent",
+  "version": "1.0.0",
+  "description": "Investment pitch creation and deal presentation agent",
+  "author": { "name": "Anthropic" },
+  "skills": [],
+  "hooks": {},
+  "mcpServers": {}
+}

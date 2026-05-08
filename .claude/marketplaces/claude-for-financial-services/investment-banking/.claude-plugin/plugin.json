@@ -1,0 +1,9 @@
+{
+  "name": "investment-banking",
+  "version": "1.0.0",
+  "description": "Investment banking workflow skills — M&A, DCF, comparables",
+  "author": { "name": "Anthropic" },
+  "skills": [],
+  "hooks": {},
+  "mcpServers": {}
+}
