@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "claude-for-financial-services": {
+      "source": {
+        "source": "directory",
+        "path": ".claude/marketplaces/claude-for-financial-services"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "earnings-reviewer@claude-for-financial-services": true
+  }
+}

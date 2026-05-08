@@ -1,0 +1,1 @@
+{"name":"claude-for-financial-services","description":"Financial services plugins for Claude Code","owner":{"name":"Anthropic"},"plugins":[{"name":"earnings-reviewer","source":"./earnings-reviewer","version":"1.0.0","description":"Earnings report reviewer for financial services"}]}
